@@ -1,0 +1,39 @@
+# LangChain core and integrations
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+
+# OpenRouter API compatibility
+openai>=1.0.0
+langchain-huggingface>=0.1.0
+
+# Local vector database
+faiss-cpu>=1.8.0
+
+# Optional remote vector database
+langchain-pinecone>=0.2.0
+
+# Hybrid retrieval (keyword search)
+rank-bm25>=0.2.2
+
+# Cross-Encoder reranking
+sentence-transformers>=3.0.0
+
+# Document loaders
+pypdf>=5.0.0
+docx2txt>=0.8
+
+# Web UI
+streamlit>=1.50.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Document generation
+reportlab>=4.2.0
+python-docx>=1.1.0
+
+# Testing
+pytest>=8.0.0
